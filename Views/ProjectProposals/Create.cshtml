@@ -1,0 +1,88 @@
+﻿@model BudgetManagement.Models.ProjectProposal
+
+@{
+    ViewData["Title"] = "Submit Project Proposal";
+}
+
+<style>
+    .outer-box {
+        background: rgba(85, 78, 111, 0.2); 
+        border: 2px solid #554E6F; 
+        border-radius: 10px;
+        padding: 25px;
+        margin-bottom: 40px;
+        box-shadow: 0 4px 8px rgba(85, 78, 111, 0.3);
+    }
+
+    
+    .form-group label {
+        font-size: 1.1rem; 
+        font-weight: bold;
+        color: white; 
+        letter-spacing: 0.5px;
+        text-transform: uppercase;
+    }
+
+    .form-control {
+        font-size: 1rem;
+        padding: 10px;
+        border-radius: 5px;
+        border: 1px solid #554E6F;
+        background: rgba(255, 255, 255, 0.1);
+        color: white;
+    }
+
+        .form-control:focus {
+            border-color: #881D2D;
+            background: rgba(255, 255, 255, 0.2);
+        }
+
+    .btn-primary {
+        background: #881D2D;
+        border: none;
+    }
+
+        .btn-primary:hover {
+            background: #AA2E3B;
+        }
+
+    .btn-secondary {
+        background: #554E6F;
+        border: none;
+        color: white;
+    }
+
+        .btn-secondary:hover {
+            background: #6B5C85;
+        }
+</style>
+
+<div class="outer-box">
+    <h1>Submit Project Proposal</h1>
+    <hr />
+
+    <form asp-action="Create" method="post">
+        <div class="form-group">
+            <label asp-for="ProjectName">Project Name</label>
+            <input asp-for="ProjectName" class="form-control" />
+            <span asp-validation-for="ProjectName" class="text-danger"></span>
+        </div>
+
+        <div class="form-group">
+            <label asp-for="Category">Category</label>
+            <select asp-for="Category" class="form-control" asp-items="ViewBag.Categories"></select>
+            <span asp-validation-for="Category" class="text-danger"></span>
+        </div>
+
+        <div class="form-group">
+            <label asp-for="Budget">Budget</label>
+            <input asp-for="Budget" class="form-control" />
+            <span asp-validation-for="Budget" class="text-danger"></span>
+        </div>
+
+        <div class="form-group mt-3">
+            <button type="submit" class="btn btn-primary">Submit</button>
+            <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+        </div>
+    </form>
+</div>

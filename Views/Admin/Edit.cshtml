@@ -1,0 +1,35 @@
+﻿@model BudgetManagement.Models.ProjectProposal
+
+<h2>Edit Approval Status</h2>
+
+<form asp-action="Edit" method="post">
+    <input type="hidden" asp-for="Id" />
+
+    <div class="form-group">
+        <label>Project Name</label>
+        <input asp-for="ProjectName" class="form-control" disabled />
+    </div>
+
+    <div class="form-group">
+        <label>Category</label>
+        <input asp-for="Category" class="form-control" disabled />
+    </div>
+
+    <div class="form-group">
+        <label>Budget</label>
+        <input asp-for="Budget" class="form-control" type="number" disabled />
+    </div>
+
+    <div class="form-group">
+        <label>Status</label>
+        <select name="status" class="form-control">
+            <option value="Pending" selected="@(Model.Status == "Pending")">Pending</option>
+            <option value="Approved" selected="@(Model.Status == "Approved")">Approved</option>
+            <option value="Denied" selected="@(Model.Status == "Denied")">Denied</option>
+        </select>
+        <span asp-validation-for="Status" class="text-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Save Changes</button>
+    <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+</form>

@@ -1,0 +1,101 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - BudgetManagement</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/BudgetManagement.styles.css" asp-append-version="true" />
+
+    <style>
+        /* Ruby Gradient Navbar */
+        .navbar {
+            background: linear-gradient(to right, #9B111E, #FF5555) !important; /* Ruby gradient */
+            padding: 10px 0;
+            border-bottom: 4px solid black;
+        }
+
+            /* Navbar Links - Ensures Visibility */
+            .navbar a {
+                color: white !important;
+                font-weight: bold;
+                transition: color 0.3s;
+            }
+
+                .navbar a:hover {
+                    color: #000000 !important; /* Turns black on hover for contrast */
+                }
+
+        /* Page Background */
+        body {
+            background-color: black;
+            color: white;
+        }
+
+        /* Table Styling */
+        .table {
+            background-color: rgba(255, 0, 0, 0.2); /* Slight red tint */
+            color: white;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+            .table th {
+                background: linear-gradient(to right, #9B111E, #FF5555); /* Ruby gradient */
+                color: white;
+                padding: 10px;
+                border-bottom: 2px solid black; /* Defines boundary */
+            }
+
+            .table td {
+                padding: 10px;
+                border-color: #9B111E;
+            }
+
+        /* Button Styling */
+        .btn-primary {
+            background: #9B111E;
+            border: none;
+        }
+
+            .btn-primary:hover {
+                background: #FF3333;
+            }
+    </style>
+</head>
+<body>
+    <!-- Navbar with Ruby Gradient -->
+    <nav class="navbar navbar-expand-sm navbar-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" asp-area="" asp-controller="Home" asp-action="Index">BudgetManagement</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target=".navbar-collapse" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="navbar-collapse collapse d-sm-inline-flex justify-content-between">
+                <ul class="navbar-nav flex-grow-1">
+                    
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+    </div>
+
+    <footer class="border-top footer text-muted">
+        <div class="container">
+            &copy; 2025 - BudgetManagement - <a asp-area="" asp-controller="Home" asp-action="Privacy">Privacy</a>
+        </div>
+    </footer>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

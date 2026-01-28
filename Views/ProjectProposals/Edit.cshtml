@@ -1,0 +1,95 @@
+﻿@model BudgetManagement.Models.ProjectProposal
+
+@{
+    ViewData["Title"] = "Edit";
+}
+
+<style>
+    .outer-box {
+        background: rgba(85, 78, 111, 0.2);
+        border: 2px solid #554E6F;
+        border-radius: 10px;
+        padding: 25px;
+        margin-bottom: 40px;
+        box-shadow: 0 4px 8px rgba(85, 78, 111, 0.3);
+    }
+
+    .edit-box {
+        background: rgba(136, 29, 45, 0.2);
+        border: 2px solid #881D2D;
+        border-radius: 10px;
+        padding: 20px;
+        box-shadow: 0 4px 8px rgba(136, 29, 45, 0.3);
+    }
+
+    .btn-primary {
+        background: #881D2D;
+        border: none;
+    }
+
+        .btn-primary:hover {
+            background: #AA2E3B;
+        }
+
+    .btn-secondary {
+        background: #554E6F;
+        border: none;
+        color: white;
+    }
+
+        .btn-secondary:hover {
+            background: #6B5C85;
+        }
+</style>
+
+<div class="outer-box">
+    <h1>Edit Project Proposal</h1>
+    <hr />
+
+    <div class="edit-box">
+        <div class="row">
+            <div class="col-md-6">
+                <form asp-action="Edit">
+                    <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+                    <input type="hidden" asp-for="Id" />
+
+                    <div class="form-group">
+                        <label asp-for="ProjectName" class="control-label"></label>
+                        <input asp-for="ProjectName" class="form-control" />
+                        <span asp-validation-for="ProjectName" class="text-danger"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label asp-for="Category" class="control-label"></label>
+                        <input asp-for="Category" class="form-control" />
+                        <span asp-validation-for="Category" class="text-danger"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label asp-for="Budget" class="control-label"></label>
+                        <input asp-for="Budget" class="form-control" />
+                        <span asp-validation-for="Budget" class="text-danger"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label asp-for="Status" class="control-label"></label>
+                        <input asp-for="Status" class="form-control" readonly />
+                        <input type="hidden" asp-for="Status" /> <!-- Ensure Status is submitted -->
+                        <span asp-validation-for="Status" class="text-danger"></span>
+                    </div>
+
+                    <div class="form-group mt-3">
+                        <input type="submit" value="Save" class="btn btn-primary" />
+                        <a asp-action="Index" class="btn btn-secondary">Back to List</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

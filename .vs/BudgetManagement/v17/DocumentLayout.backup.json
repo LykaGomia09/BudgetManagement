@@ -1,0 +1,565 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HUAWEI\\Downloads\\BudgetManagement_UpdatedActions\\BudgetManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0C31E856-53B6-4838-8DC3-E6748579729C}|BudgetManagement.csproj|c:\\users\\huawei\\downloads\\budgetmanagement_updatedactions\\budgetmanagement\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0C31E856-53B6-4838-8DC3-E6748579729C}|BudgetManagement.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C31E856-53B6-4838-8DC3-E6748579729C}|BudgetManagement.csproj|c:\\users\\huawei\\downloads\\budgetmanagement_updatedactions\\budgetmanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C31E856-53B6-4838-8DC3-E6748579729C}|BudgetManagement.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C31E856-53B6-4838-8DC3-E6748579729C}|BudgetManagement.csproj|c:\\users\\huawei\\downloads\\budgetmanagement_updatedactions\\budgetmanagement\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C31E856-53B6-4838-8DC3-E6748579729C}|BudgetManagement.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C31E856-53B6-4838-8DC3-E6748579729C}|BudgetManagement.csproj|c:\\users\\huawei\\downloads\\budgetmanagement_updatedactions\\budgetmanagement\\data\\budgetdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C31E856-53B6-4838-8DC3-E6748579729C}|BudgetManagement.csproj|solutionrelative:data\\budgetdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C31E856-53B6-4838-8DC3-E6748579729C}|BudgetManagement.csproj|c:\\users\\huawei\\downloads\\budgetmanagement_updatedactions\\budgetmanagement\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0C31E856-53B6-4838-8DC3-E6748579729C}|BudgetManagement.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C31E856-53B6-4838-8DC3-E6748579729C}|BudgetManagement.csproj|c:\\users\\huawei\\downloads\\budgetmanagement_updatedactions\\budgetmanagement\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0C31E856-53B6-4838-8DC3-E6748579729C}|BudgetManagement.csproj|solutionrelative:views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C31E856-53B6-4838-8DC3-E6748579729C}|BudgetManagement.csproj|c:\\users\\huawei\\downloads\\budgetmanagement_updatedactions\\budgetmanagement\\controllers\\projectproposalscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C31E856-53B6-4838-8DC3-E6748579729C}|BudgetManagement.csproj|solutionrelative:controllers\\projectproposalscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HUAWEI\\Downloads\\BudgetManagement_UpdatedActions\\BudgetManagement\\Migrations\\BudgetDb\\20250310234326_InitialCreate_Budget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\BudgetDb\\20250310234326_InitialCreate_Budget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C31E856-53B6-4838-8DC3-E6748579729C}|BudgetManagement.csproj|c:\\users\\huawei\\downloads\\budgetmanagement_updatedactions\\budgetmanagement\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C31E856-53B6-4838-8DC3-E6748579729C}|BudgetManagement.csproj|solutionrelative:controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C31E856-53B6-4838-8DC3-E6748579729C}|BudgetManagement.csproj|c:\\users\\huawei\\downloads\\budgetmanagement_updatedactions\\budgetmanagement\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0C31E856-53B6-4838-8DC3-E6748579729C}|BudgetManagement.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C31E856-53B6-4838-8DC3-E6748579729C}|BudgetManagement.csproj|c:\\users\\huawei\\downloads\\budgetmanagement_updatedactions\\budgetmanagement\\views\\admin\\setbudget.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0C31E856-53B6-4838-8DC3-E6748579729C}|BudgetManagement.csproj|solutionrelative:views\\admin\\setbudget.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C31E856-53B6-4838-8DC3-E6748579729C}|BudgetManagement.csproj|c:\\users\\huawei\\downloads\\budgetmanagement_updatedactions\\budgetmanagement\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0C31E856-53B6-4838-8DC3-E6748579729C}|BudgetManagement.csproj|solutionrelative:views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C31E856-53B6-4838-8DC3-E6748579729C}|BudgetManagement.csproj|c:\\users\\huawei\\downloads\\budgetmanagement_updatedactions\\budgetmanagement\\views\\projectproposals\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0C31E856-53B6-4838-8DC3-E6748579729C}|BudgetManagement.csproj|solutionrelative:views\\projectproposals\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C31E856-53B6-4838-8DC3-E6748579729C}|BudgetManagement.csproj|c:\\users\\huawei\\downloads\\budgetmanagement_updatedactions\\budgetmanagement\\controllers\\budgetcategoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C31E856-53B6-4838-8DC3-E6748579729C}|BudgetManagement.csproj|solutionrelative:controllers\\budgetcategoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C31E856-53B6-4838-8DC3-E6748579729C}|BudgetManagement.csproj|c:\\users\\huawei\\downloads\\budgetmanagement_updatedactions\\budgetmanagement\\views\\projectproposals\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0C31E856-53B6-4838-8DC3-E6748579729C}|BudgetManagement.csproj|solutionrelative:views\\projectproposals\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C31E856-53B6-4838-8DC3-E6748579729C}|BudgetManagement.csproj|c:\\users\\huawei\\downloads\\budgetmanagement_updatedactions\\budgetmanagement\\models\\budgetcategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C31E856-53B6-4838-8DC3-E6748579729C}|BudgetManagement.csproj|solutionrelative:models\\budgetcategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C31E856-53B6-4838-8DC3-E6748579729C}|BudgetManagement.csproj|c:\\users\\huawei\\downloads\\budgetmanagement_updatedactions\\budgetmanagement\\models\\projectproposal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C31E856-53B6-4838-8DC3-E6748579729C}|BudgetManagement.csproj|solutionrelative:models\\projectproposal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C31E856-53B6-4838-8DC3-E6748579729C}|BudgetManagement.csproj|c:\\users\\huawei\\downloads\\budgetmanagement_updatedactions\\budgetmanagement\\views\\admin\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0C31E856-53B6-4838-8DC3-E6748579729C}|BudgetManagement.csproj|solutionrelative:views\\admin\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C31E856-53B6-4838-8DC3-E6748579729C}|BudgetManagement.csproj|c:\\users\\huawei\\downloads\\budgetmanagement_updatedactions\\budgetmanagement\\views\\admin\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0C31E856-53B6-4838-8DC3-E6748579729C}|BudgetManagement.csproj|solutionrelative:views\\admin\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C31E856-53B6-4838-8DC3-E6748579729C}|BudgetManagement.csproj|c:\\users\\huawei\\downloads\\budgetmanagement_updatedactions\\budgetmanagement\\views\\projectproposals\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0C31E856-53B6-4838-8DC3-E6748579729C}|BudgetManagement.csproj|solutionrelative:views\\projectproposals\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C31E856-53B6-4838-8DC3-E6748579729C}|BudgetManagement.csproj|c:\\users\\huawei\\downloads\\budgetmanagement_updatedactions\\budgetmanagement\\views\\projectproposals\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0C31E856-53B6-4838-8DC3-E6748579729C}|BudgetManagement.csproj|solutionrelative:views\\projectproposals\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C31E856-53B6-4838-8DC3-E6748579729C}|BudgetManagement.csproj|c:\\users\\huawei\\downloads\\budgetmanagement_updatedactions\\budgetmanagement\\views\\projectproposals\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0C31E856-53B6-4838-8DC3-E6748579729C}|BudgetManagement.csproj|solutionrelative:views\\projectproposals\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C31E856-53B6-4838-8DC3-E6748579729C}|BudgetManagement.csproj|c:\\users\\huawei\\downloads\\budgetmanagement_updatedactions\\budgetmanagement\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{0C31E856-53B6-4838-8DC3-E6748579729C}|BudgetManagement.csproj|solutionrelative:wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C31E856-53B6-4838-8DC3-E6748579729C}|BudgetManagement.csproj|c:\\users\\huawei\\downloads\\budgetmanagement_updatedactions\\budgetmanagement\\views\\budgetcategories\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0C31E856-53B6-4838-8DC3-E6748579729C}|BudgetManagement.csproj|solutionrelative:views\\budgetcategories\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C31E856-53B6-4838-8DC3-E6748579729C}|BudgetManagement.csproj|c:\\users\\huawei\\downloads\\budgetmanagement_updatedactions\\budgetmanagement\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0C31E856-53B6-4838-8DC3-E6748579729C}|BudgetManagement.csproj|solutionrelative:views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C31E856-53B6-4838-8DC3-E6748579729C}|BudgetManagement.csproj|c:\\users\\huawei\\downloads\\budgetmanagement_updatedactions\\budgetmanagement\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0C31E856-53B6-4838-8DC3-E6748579729C}|BudgetManagement.csproj|solutionrelative:views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C31E856-53B6-4838-8DC3-E6748579729C}|BudgetManagement.csproj|c:\\users\\huawei\\downloads\\budgetmanagement_updatedactions\\budgetmanagement\\views\\budgetcategories\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0C31E856-53B6-4838-8DC3-E6748579729C}|BudgetManagement.csproj|solutionrelative:views\\budgetcategories\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C31E856-53B6-4838-8DC3-E6748579729C}|BudgetManagement.csproj|c:\\users\\huawei\\downloads\\budgetmanagement_updatedactions\\budgetmanagement\\views\\budgetcategories\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0C31E856-53B6-4838-8DC3-E6748579729C}|BudgetManagement.csproj|solutionrelative:views\\budgetcategories\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C31E856-53B6-4838-8DC3-E6748579729C}|BudgetManagement.csproj|c:\\users\\huawei\\downloads\\budgetmanagement_updatedactions\\budgetmanagement\\viewmodels\\admindashboardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C31E856-53B6-4838-8DC3-E6748579729C}|BudgetManagement.csproj|solutionrelative:viewmodels\\admindashboardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C31E856-53B6-4838-8DC3-E6748579729C}|BudgetManagement.csproj|c:\\users\\huawei\\downloads\\budgetmanagement_updatedactions\\budgetmanagement\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C31E856-53B6-4838-8DC3-E6748579729C}|BudgetManagement.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C31E856-53B6-4838-8DC3-E6748579729C}|BudgetManagement.csproj|c:\\users\\huawei\\downloads\\budgetmanagement_updatedactions\\budgetmanagement\\migrations\\20250209124233_iniitialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C31E856-53B6-4838-8DC3-E6748579729C}|BudgetManagement.csproj|solutionrelative:migrations\\20250209124233_iniitialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C31E856-53B6-4838-8DC3-E6748579729C}|BudgetManagement.csproj|c:\\users\\huawei\\downloads\\budgetmanagement_updatedactions\\budgetmanagement\\migrations\\20250209122803_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C31E856-53B6-4838-8DC3-E6748579729C}|BudgetManagement.csproj|solutionrelative:migrations\\20250209122803_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C31E856-53B6-4838-8DC3-E6748579729C}|BudgetManagement.csproj|c:\\users\\huawei\\downloads\\budgetmanagement_updatedactions\\budgetmanagement\\migrations\\20250310234040_initialcreate_application.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C31E856-53B6-4838-8DC3-E6748579729C}|BudgetManagement.csproj|solutionrelative:migrations\\20250310234040_initialcreate_application.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C31E856-53B6-4838-8DC3-E6748579729C}|BudgetManagement.csproj|c:\\users\\huawei\\downloads\\budgetmanagement_updatedactions\\budgetmanagement\\migrations\\budgetdb\\20250310234730_initialcreate_budget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C31E856-53B6-4838-8DC3-E6748579729C}|BudgetManagement.csproj|solutionrelative:migrations\\budgetdb\\20250310234730_initialcreate_budget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Downloads\\BudgetManagement_UpdatedActions\\BudgetManagement\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\HUAWEI\\Downloads\\BudgetManagement_UpdatedActions\\BudgetManagement\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-02-09T10:30:09.476Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BudgetDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Downloads\\BudgetManagement_UpdatedActions\\BudgetManagement\\Data\\BudgetDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\BudgetDbContext.cs",
+              "ToolTip": "C:\\Users\\HUAWEI\\Downloads\\BudgetManagement_UpdatedActions\\BudgetManagement\\Data\\BudgetDbContext.cs",
+              "RelativeToolTip": "Data\\BudgetDbContext.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAQwBQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-10T23:35:59.207Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Downloads\\BudgetManagement_UpdatedActions\\BudgetManagement\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\HUAWEI\\Downloads\\BudgetManagement_UpdatedActions\\BudgetManagement\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAgwCQAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-09T10:30:20.596Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "20250310234040_InitialCreate_Application.cs",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Downloads\\BudgetManagement_UpdatedActions\\BudgetManagement\\Migrations\\20250310234040_InitialCreate_Application.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250310234040_InitialCreate_Application.cs",
+              "ToolTip": "C:\\Users\\HUAWEI\\Downloads\\BudgetManagement_UpdatedActions\\BudgetManagement\\Migrations\\20250310234040_InitialCreate_Application.cs",
+              "RelativeToolTip": "Migrations\\20250310234040_InitialCreate_Application.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-10T23:40:40.753Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Downloads\\BudgetManagement_UpdatedActions\\BudgetManagement\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\HUAWEI\\Downloads\\BudgetManagement_UpdatedActions\\BudgetManagement\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAcwE0AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-09T12:44:38.909Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Downloads\\BudgetManagement_UpdatedActions\\BudgetManagement\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\HUAWEI\\Downloads\\BudgetManagement_UpdatedActions\\BudgetManagement\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAzwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-09T10:29:32.526Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Downloads\\BudgetManagement_UpdatedActions\\BudgetManagement\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\Users\\HUAWEI\\Downloads\\BudgetManagement_UpdatedActions\\BudgetManagement\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-10T23:55:19.831Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "20250310234326_InitialCreate_Budget.cs",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Downloads\\BudgetManagement_UpdatedActions\\BudgetManagement\\Migrations\\BudgetDb\\20250310234326_InitialCreate_Budget.cs",
+              "RelativeDocumentMoniker": "Migrations\\BudgetDb\\20250310234326_InitialCreate_Budget.cs",
+              "ToolTip": "C:\\Users\\HUAWEI\\Downloads\\BudgetManagement_UpdatedActions\\BudgetManagement\\Migrations\\BudgetDb\\20250310234326_InitialCreate_Budget.cs",
+              "RelativeToolTip": "Migrations\\BudgetDb\\20250310234326_InitialCreate_Budget.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-10T23:43:26.924Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProjectProposalsController.cs",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Downloads\\BudgetManagement_UpdatedActions\\BudgetManagement\\Controllers\\ProjectProposalsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProjectProposalsController.cs",
+              "ToolTip": "C:\\Users\\HUAWEI\\Downloads\\BudgetManagement_UpdatedActions\\BudgetManagement\\Controllers\\ProjectProposalsController.cs",
+              "RelativeToolTip": "Controllers\\ProjectProposalsController.cs",
+              "ViewState": "AgIAAJcAAAAAAAAAAAAUwKQAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-09T12:26:13.72Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "20250310234730_InitialCreate_Budget.cs",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Downloads\\BudgetManagement_UpdatedActions\\BudgetManagement\\Migrations\\BudgetDb\\20250310234730_InitialCreate_Budget.cs",
+              "RelativeDocumentMoniker": "Migrations\\BudgetDb\\20250310234730_InitialCreate_Budget.cs",
+              "ToolTip": "C:\\Users\\HUAWEI\\Downloads\\BudgetManagement_UpdatedActions\\BudgetManagement\\Migrations\\BudgetDb\\20250310234730_InitialCreate_Budget.cs",
+              "RelativeToolTip": "Migrations\\BudgetDb\\20250310234730_InitialCreate_Budget.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-10T23:47:30.715Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Downloads\\BudgetManagement_UpdatedActions\\BudgetManagement\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\HUAWEI\\Downloads\\BudgetManagement_UpdatedActions\\BudgetManagement\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "Controllers\\AdminController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBYAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-09T12:33:54.735Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Downloads\\BudgetManagement_UpdatedActions\\BudgetManagement\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\HUAWEI\\Downloads\\BudgetManagement_UpdatedActions\\BudgetManagement\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-09T02:29:29.806Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Downloads\\BudgetManagement_UpdatedActions\\BudgetManagement\\Views\\Admin\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\Index.cshtml",
+              "ToolTip": "C:\\Users\\HUAWEI\\Downloads\\BudgetManagement_UpdatedActions\\BudgetManagement\\Views\\Admin\\Index.cshtml",
+              "RelativeToolTip": "Views\\Admin\\Index.cshtml",
+              "ViewState": "AQIAAEgAAAAAAAAAAAAAAAMAAAAEAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-09T12:36:20.701Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Downloads\\BudgetManagement_UpdatedActions\\BudgetManagement\\Views\\ProjectProposals\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\ProjectProposals\\Create.cshtml",
+              "ToolTip": "C:\\Users\\HUAWEI\\Downloads\\BudgetManagement_UpdatedActions\\BudgetManagement\\Views\\ProjectProposals\\Create.cshtml",
+              "RelativeToolTip": "Views\\ProjectProposals\\Create.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAsAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-09T12:48:23.064Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SetBudget.cshtml",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Downloads\\BudgetManagement_UpdatedActions\\BudgetManagement\\Views\\Admin\\SetBudget.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\SetBudget.cshtml",
+              "ToolTip": "C:\\Users\\HUAWEI\\Downloads\\BudgetManagement_UpdatedActions\\BudgetManagement\\Views\\Admin\\SetBudget.cshtml",
+              "RelativeToolTip": "Views\\Admin\\SetBudget.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-09T12:37:17.506Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Downloads\\BudgetManagement_UpdatedActions\\BudgetManagement\\Views\\Admin\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\Details.cshtml",
+              "ToolTip": "C:\\Users\\HUAWEI\\Downloads\\BudgetManagement_UpdatedActions\\BudgetManagement\\Views\\Admin\\Details.cshtml",
+              "RelativeToolTip": "Views\\Admin\\Details.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-10T00:11:33.817Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "BudgetCategory.cs",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Downloads\\BudgetManagement_UpdatedActions\\BudgetManagement\\Models\\BudgetCategory.cs",
+              "RelativeDocumentMoniker": "Models\\BudgetCategory.cs",
+              "ToolTip": "C:\\Users\\HUAWEI\\Downloads\\BudgetManagement_UpdatedActions\\BudgetManagement\\Models\\BudgetCategory.cs",
+              "RelativeToolTip": "Models\\BudgetCategory.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-09T10:28:33.807Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Downloads\\BudgetManagement_UpdatedActions\\BudgetManagement\\Views\\ProjectProposals\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\ProjectProposals\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\HUAWEI\\Downloads\\BudgetManagement_UpdatedActions\\BudgetManagement\\Views\\ProjectProposals\\Edit.cshtml",
+              "RelativeToolTip": "Views\\ProjectProposals\\Edit.cshtml",
+              "ViewState": "AQIAADEAAAAAAAAAAAAAwFAAAAAxAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-10T00:02:54.011Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Downloads\\BudgetManagement_UpdatedActions\\BudgetManagement\\Views\\ProjectProposals\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\ProjectProposals\\Index.cshtml",
+              "ToolTip": "C:\\Users\\HUAWEI\\Downloads\\BudgetManagement_UpdatedActions\\BudgetManagement\\Views\\ProjectProposals\\Index.cshtml",
+              "RelativeToolTip": "Views\\ProjectProposals\\Index.cshtml",
+              "ViewState": "AQIAAFcAAAAAAAAAAAAmwHsAAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-09T13:26:58.43Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "BudgetCategoriesController.cs",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Downloads\\BudgetManagement_UpdatedActions\\BudgetManagement\\Controllers\\BudgetCategoriesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\BudgetCategoriesController.cs",
+              "ToolTip": "C:\\Users\\HUAWEI\\Downloads\\BudgetManagement_UpdatedActions\\BudgetManagement\\Controllers\\BudgetCategoriesController.cs",
+              "RelativeToolTip": "Controllers\\BudgetCategoriesController.cs",
+              "ViewState": "AQIAAF8AAAAAAAAAAAAuwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-09T12:38:07.324Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ProjectProposal.cs",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Downloads\\BudgetManagement_UpdatedActions\\BudgetManagement\\Models\\ProjectProposal.cs",
+              "RelativeDocumentMoniker": "Models\\ProjectProposal.cs",
+              "ToolTip": "C:\\Users\\HUAWEI\\Downloads\\BudgetManagement_UpdatedActions\\BudgetManagement\\Models\\ProjectProposal.cs",
+              "RelativeToolTip": "Models\\ProjectProposal.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-09T10:26:03.366Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Downloads\\BudgetManagement_UpdatedActions\\BudgetManagement\\Views\\Admin\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\HUAWEI\\Downloads\\BudgetManagement_UpdatedActions\\BudgetManagement\\Views\\Admin\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Admin\\Edit.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-10T00:09:03.937Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Downloads\\BudgetManagement_UpdatedActions\\BudgetManagement\\Views\\ProjectProposals\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\ProjectProposals\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\HUAWEI\\Downloads\\BudgetManagement_UpdatedActions\\BudgetManagement\\Views\\ProjectProposals\\Delete.cshtml",
+              "RelativeToolTip": "Views\\ProjectProposals\\Delete.cshtml",
+              "ViewState": "AQIAAAQAAAAAAAAAAAAcwAgAAAAsAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-09T09:37:49.069Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Downloads\\BudgetManagement_UpdatedActions\\BudgetManagement\\Views\\ProjectProposals\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\ProjectProposals\\Details.cshtml",
+              "ToolTip": "C:\\Users\\HUAWEI\\Downloads\\BudgetManagement_UpdatedActions\\BudgetManagement\\Views\\ProjectProposals\\Details.cshtml",
+              "RelativeToolTip": "Views\\ProjectProposals\\Details.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAsAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-09T09:36:09.333Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Downloads\\BudgetManagement_UpdatedActions\\BudgetManagement\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\HUAWEI\\Downloads\\BudgetManagement_UpdatedActions\\BudgetManagement\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "wwwroot\\css\\site.css",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-03-09T09:01:41.361Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Downloads\\BudgetManagement_UpdatedActions\\BudgetManagement\\Views\\BudgetCategories\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\BudgetCategories\\Index.cshtml",
+              "ToolTip": "C:\\Users\\HUAWEI\\Downloads\\BudgetManagement_UpdatedActions\\BudgetManagement\\Views\\BudgetCategories\\Index.cshtml",
+              "RelativeToolTip": "Views\\BudgetCategories\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-09T13:56:44.3Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Downloads\\BudgetManagement_UpdatedActions\\BudgetManagement\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\HUAWEI\\Downloads\\BudgetManagement_UpdatedActions\\BudgetManagement\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-09T02:29:26.49Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Downloads\\BudgetManagement_UpdatedActions\\BudgetManagement\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\HUAWEI\\Downloads\\BudgetManagement_UpdatedActions\\BudgetManagement\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-09T02:29:23.771Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Downloads\\BudgetManagement_UpdatedActions\\BudgetManagement\\Views\\BudgetCategories\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\BudgetCategories\\Create.cshtml",
+              "ToolTip": "C:\\Users\\HUAWEI\\Downloads\\BudgetManagement_UpdatedActions\\BudgetManagement\\Views\\BudgetCategories\\Create.cshtml",
+              "RelativeToolTip": "Views\\BudgetCategories\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-10T00:00:47.676Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Downloads\\BudgetManagement_UpdatedActions\\BudgetManagement\\Views\\BudgetCategories\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\BudgetCategories\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\HUAWEI\\Downloads\\BudgetManagement_UpdatedActions\\BudgetManagement\\Views\\BudgetCategories\\Edit.cshtml",
+              "RelativeToolTip": "Views\\BudgetCategories\\Edit.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABsAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-10T00:09:06.792Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "AdminDashboardViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Downloads\\BudgetManagement_UpdatedActions\\BudgetManagement\\ViewModels\\AdminDashboardViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\AdminDashboardViewModel.cs",
+              "ToolTip": "C:\\Users\\HUAWEI\\Downloads\\BudgetManagement_UpdatedActions\\BudgetManagement\\ViewModels\\AdminDashboardViewModel.cs",
+              "RelativeToolTip": "ViewModels\\AdminDashboardViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-09T23:56:20.157Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Downloads\\BudgetManagement_UpdatedActions\\BudgetManagement\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\HUAWEI\\Downloads\\BudgetManagement_UpdatedActions\\BudgetManagement\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-09T12:42:54.577Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "20250209124233_IniitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Downloads\\BudgetManagement_UpdatedActions\\BudgetManagement\\Migrations\\20250209124233_IniitialCreate.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250209124233_IniitialCreate.cs",
+              "ToolTip": "C:\\Users\\HUAWEI\\Downloads\\BudgetManagement_UpdatedActions\\BudgetManagement\\Migrations\\20250209124233_IniitialCreate.cs",
+              "RelativeToolTip": "Migrations\\20250209124233_IniitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-09T12:42:33.59Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "20250209122803_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\HUAWEI\\Downloads\\BudgetManagement_UpdatedActions\\BudgetManagement\\Migrations\\20250209122803_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250209122803_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\HUAWEI\\Downloads\\BudgetManagement_UpdatedActions\\BudgetManagement\\Migrations\\20250209122803_InitialCreate.cs",
+              "RelativeToolTip": "Migrations\\20250209122803_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-09T12:28:04.544Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

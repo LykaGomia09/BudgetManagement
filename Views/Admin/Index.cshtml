@@ -1,0 +1,147 @@
+﻿@model BudgetManagement.ViewModels.AdminDashboardViewModel
+
+<style>
+    
+    .box-container {
+        background: rgba(255, 0, 0, 0.2); 
+        border: 2px solid #9B111E; 
+        border-radius: 10px;
+        padding: 20px;
+        margin-bottom: 30px;
+        box-shadow: 0 4px 8px rgba(255, 0, 0, 0.3);
+    }
+
+    
+    .table {
+        background-color: rgba(255, 255, 255, 0.1);
+        color: white;
+        border-radius: 10px;
+        overflow: hidden;
+    }
+
+        .table th {
+            background: linear-gradient(to right, #9B111E, #FF5555);
+            color: white;
+            padding: 10px;
+            border-bottom: 2px solid black;
+        }
+
+        .table td {
+            padding: 10px;
+            border-color: #9B111E;
+        }
+
+    
+    .btn-primary, .btn-home {
+        background: #9B111E;
+        border: none;
+        color: white;
+        padding: 10px 20px;
+        border-radius: 5px;
+        text-decoration: none;
+        font-weight: bold;
+        display: inline-block;
+        text-align: center;
+        margin-top: 10px;
+    }
+
+        .btn-primary:hover, .btn-home:hover {
+            background: #FF3333;
+        }
+
+    .btn-warning { 
+        background: #881D2D;
+        border: none;
+        color: white;
+    }
+
+        .btn-warning:hover {
+            background: #A52A3C;
+        }
+
+    .btn-info { 
+        background: #554E6F;
+        border: none;
+        color: white;
+    }
+
+        .btn-info:hover {
+            background: #726B91;
+        }
+
+    
+    .home-button-container {
+        text-align: center;
+        margin-top: 20px;
+    }
+</style>
+
+
+<div class="box-container">
+    <h2>Budget per Category</h2>
+
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Category Name</th>
+                <th>Allocated Budget</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var category in Model.BudgetCategories)
+            {
+                <tr>
+                    <td>@category.Name</td>
+                    <td>@category.AllocatedBudget</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+
+    <a asp-controller="Admin" asp-action="SetBudget" class="btn btn-primary">Set Budget for Categories</a>
+</div>
+
+
+<div class="box-container">
+    <h1>Project Proposals</h1>
+
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Project Name</th>
+                <th>Category</th>
+                <th>Budget</th>
+                <th>Status</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var proposal in Model.Proposals)
+            {
+                <tr>
+                    <td>@proposal.ProjectName</td>
+                    <td>@proposal.Category</td>
+                    <td>@proposal.Budget.ToString("N2")</td>
+                    <td>@proposal.Status</td>
+                    <td>
+                        @if (proposal.Status == "Pending")
+                        {
+                            <a asp-action="Approve" asp-route-id="@proposal.Id" class="btn btn-success">Approve</a>
+                            <a asp-action="Deny" asp-route-id="@proposal.Id" class="btn btn-danger">Deny</a>
+                        }
+                        else
+                        {
+                            <a asp-controller="Admin" asp-action="Edit" asp-route-id="@proposal.Id" class="btn btn-warning">Edit</a>
+                            <a asp-controller="Admin" asp-action="Details" asp-route-id="@proposal.Id" class="btn btn-info">Details</a>
+                        }
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>
+
+<!-- Back to Home Button (Outside and Below the Box) -->
+<div class="home-button-container">
+    <a asp-controller="Home" asp-action="Index" class="btn btn-primary btn-home">Back to Home</a>
+</div>
